@@ -54,10 +54,11 @@ NN/             巻（00 序・凡例、01〜08 巻之一〜八、09 後再敘�
 - 和刻本の巻末にある曲直瀬玄朔の識語（底本の玄朔の跋とは別の文）を補った。
 - 和刻本の巻頭の目録・刊記・旧蔵者の書き入れは入れていない。
 
-### 訂正（校訂、33か所）
+### 訂正（校訂、38か所）
 
 - 和刻本の字と文意で明らかな誤りとわかるもの：人名・書名（玉叔和→王叔和、待御→侍御）、薬名（豆鼓→豆豉、伏竜胆→伏竜肝、白滑百→白滑石）、語（茎吐→茎葉、腹中刺病→刺痛、子官→子宮、臓俯→臓腑、口服歪斜→口眼歪斜、黄柏治温熱→湿熱、或針焙→針烙 など）、同じ書の用例（湯泡十次→七次、万挙五全→万挙万全）。
 - 方名と出典の括弧の位置の誤り（〖一方丹〗（渓）→〖一方〗（丹渓）、〖升陽散〗（火湯東垣）→〖升陽散火湯〗（東垣）など15か所）。
+- 文意・引用元・書の中の用例で明らかな誤り（外胃風雨→外冒風雨〔丹渓の文の引用。局方発揮〕、散鬱乾結→散鬱開結、簿皮紙→薄皮紙、出典の（産室）→（産宝）2か所）。
 - 決め手のない違い、意味の同じ違いは改めず、校異に記した。
 
 ### 照合した資料
@@ -77,4 +78,4 @@ NN/             巻（00 序・凡例、01〜08 巻之一〜八、09 後再敘�
 
 ## English summary
 
-Structured edition of the *Yixue zhengzhuan* (*Orthodox Transmission of Medicine*, preface 1515, 8 juan) by Yu Tuan (Ming dynasty), based on the Zhongyi jicheng transcription and divided into 1483 units (sections and formulas). The text was collated in full against the other electronic texts of the same lineage (Daizhige, Wikisource) and against the NDL automatic OCR of the 1622 Japanese woodblock edition. Passages deleted from the modern electronic lineage as "superstition" (marked "……" in the base text) and a few other lost passages were restored from the OCR, with uncertain characters shown as □. Textual notes record 33 emendations, 28 supplements and 55 variants. It has not yet been checked against images of the printed editions. No translation is included yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes were produced with the help of an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Yixue zhengzhuan* (*Orthodox Transmission of Medicine*, preface 1515, 8 juan) by Yu Tuan (Ming dynasty), based on the Zhongyi jicheng transcription and divided into 1483 units (sections and formulas). The text was collated in full against the other electronic texts of the same lineage (Daizhige, Wikisource) and against the NDL automatic OCR of the 1622 Japanese woodblock edition. Passages deleted from the modern electronic lineage as "superstition" (marked "……" in the base text) and a few other lost passages were restored from the OCR, with uncertain characters shown as □. Textual notes record 38 emendations, 28 supplements and 55 variants. It has not yet been checked against images of the printed editions. No translation is included yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes were produced with the help of an LLM and may contain errors; they are not medical advice.
