@@ -1,0 +1,22 @@
+title: 医学正伝 原文
+description: 明の虞摶『医学正伝』（1515）8巻の原文（電子テキストを和刻本の OCR と比べて訂正・補ったもの）と、校異・校訂・挿入の注。訳はまだない
+lang: ja
+has_ja: false
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+relative_links:
+  enabled: true
+  collections: false
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+exclude:
+  - README.md
+  - LICENSE
