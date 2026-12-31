@@ -1,8 +1,8 @@
-# 医学正伝 原文
+# 医学正伝 原文・日本語訳
 
 明の虞摶（字は天民、号は花渓恒徳老人。浙江義烏の人）の『医学正伝』8巻（正徳10年〔1515〕序）の原文を、門・論・脈法・方法・方ごとの小さな単位に分け、資料間の異同（校異）・校訂・挿入の注を付けて、人にも機械にも読みやすい形にしたもの。
 
-いまあるのは原文と注だけで、**日本語訳・英訳・解説はまだない**。原文の句読点は底本（電子テキスト）のもので、このプロジェクトではまだ句読点を付け直していない（YAML の `punctuated: false`）。
+原文と注のほか、00 序・凡例、01 巻之一（115単位）、09 後再敘・跋に日本語訳（原文の訳）がある。巻之二〜八の訳は作成中。**英訳・解説はまだない**。原文の句読点は底本（電子テキスト）のもので、このプロジェクトではまだ句読点を付け直していない（YAML の `punctuated: false`）。
 
 ## 構成
 
@@ -11,6 +11,7 @@ index.md        巻の一覧
 NN/             巻（00 序・凡例、01〜08 巻之一〜八、09 後再敘・跋）
   index.md      単位の一覧
   NNN.md        原文＋校異・校訂・注釈
+  NNN.ja.md     日本語訳：原文の訳（訳のある単位だけ）
 ```
 
 - 巻は底本の並びのまま。00 は虞摶の序と凡例。01 は医学或問（51条）と中風・傷寒、02〜08 は各門（巻之七は婦人科、巻之八は小児科）。09 は後再敘・史梧の識・曲直瀬玄朔の跋と、和刻本の玄朔の識語（補ったもの）。
@@ -32,11 +33,23 @@ NN/             巻（00 序・凡例、01〜08 巻之一〜八、09 後再敘�
 | title | 単位の題 |
 | punctuated | このプロジェクトで句読点を付け直したか（いまはすべて false） |
 
+訳のファイル（`.ja.md`）の頭には `unit` `chapter` `lang` `source`（対応する原文のファイル）`name` を付けている。
+
 ### 校異・校訂・注釈の書き方
 
 - 【校訂】（校N）：底本の字句を改めた所。改めた字句、底本の字句、根拠の資料と理由を書いた。N は校訂の通し番号。
 - 【挿入】（補N）：底本にない字句・段を、ほかの資料から補った所。補った字句（長いものは初めと終わり）、字数、出典、理由を書いた。N は挿入の通し番号。
 - 【校異】：ほかの資料の字句が底本と違うが、改めなかった所。底本の字句と資料の字句を挙げた。
+
+### 訳の書き方
+
+- 原文をすべて訳した（補った段・条を含む）。訳は直訳を基本とし、補った語や語釈は（ ）に入れた。
+- 段落は原文の段落に合わせた。見出し（太字）は原文のまま。〖 〗で示した「論」「脈法」「方法」と方名は、括弧を外して書いた。署名・年記の〖 〗は、訳も〖 〗に入れた。
+- 方の単位では、方名と主治の文、薬味と分量の段、作り方・用い方の文、加減法・按語を分けた。薬味と分量の段は原文のまま写した（薬味の注に長い説明があるときは、その訳を次の段に（ ）で添えた）。主治・作り方・加減法・按語（「愚按」）は訳した。
+- 術語は漢字で残した。方名は原文の字のまま。
+- 【校訂】【挿入】は訳の段落の終わり（または該当する文の後）に〔 〕で示した（校N・補N は注の番号）。【校異】は意味の変わるものだけ〔和刻本は…に作る〕などの形で示した。字体・通用の字の違い、電子テキストの字の誤り、分量の書き方だけの違い（半銭と五分など）は訳に示していない。
+- 原文の疑わしい所も、訳は原文のままとし、〔原文のまま〕〔原文は「…」〕などと断った。
+- 訳語と表記は、傷寒論・金匱要略・内科摘要などと同じ方針である。
 
 ## 底本と、本文の補い・訂正
 
@@ -73,10 +86,10 @@ NN/             巻（00 序・凡例、01〜08 巻之一〜八、09 後再敘�
 
 - **古典の文**（虞摶『医学正伝』の本文と序・凡例・後再敘・跋・識語、照合に用いた電子テキストの文）：パブリックドメイン。電子テキストは中醫笈成・殆知閣・Wikisource・国立国会図書館による。
 - 底本の句読点と段落の切り方は、電子テキストのもとになった近代の本の編者によるものとみられ、本文の全体に及ぶ（場所を区切って示すことはできない）。
-- **このプロジェクトで新しく書いたもの**（校異・校訂・挿入の注の説明、和刻本の OCR から起こした本文の読みと句読点、YAML の情報など）：LLM（Claude）を使って作成したもので、CC BY-SA 4.0 で提供する。詳しくは `LICENSE`。
+- **このプロジェクトで新しく書いたもの**（日本語訳、校異・校訂・挿入の注の説明、和刻本の OCR から起こした本文の読みと句読点、YAML の情報など）：LLM（Claude）を使って作成したもので、CC BY-SA 4.0 で提供する。詳しくは `LICENSE`。
 
 ---
 
 ## English summary
 
-Structured edition of the *Yixue zhengzhuan* (*Orthodox Transmission of Medicine*, preface 1515, 8 juan) by Yu Tuan (Ming dynasty), based on the Zhongyi jicheng transcription and divided into 1483 units (sections and formulas). The text was collated in full against the other electronic texts of the same lineage (Daizhige, Wikisource) and against the NDL automatic OCR of the 1622 Japanese woodblock edition. Passages deleted from the modern electronic lineage as "superstition" (marked "……" in the base text) and a few other lost passages were restored from the OCR and then re-read against images of the 1622 edition (one character that could not be read is shown as □). Textual notes record 40 emendations, 28 supplements and 64 variants. Images of the 1622 edition (National Diet Library copy) and, where a page is missing there, of the Naikaku Bunko copy of the same title (National Archives of Japan) were used to check the supplements and the places the electronic texts could not settle; the whole text has not been collated against images. No translation is included yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes were produced with the help of an LLM and may contain errors; they are not medical advice.
+Structured edition of the *Yixue zhengzhuan* (*Orthodox Transmission of Medicine*, preface 1515, 8 juan) by Yu Tuan (Ming dynasty), based on the Zhongyi jicheng transcription and divided into 1483 units (sections and formulas). The text was collated in full against the other electronic texts of the same lineage (Daizhige, Wikisource) and against the NDL automatic OCR of the 1622 Japanese woodblock edition. Passages deleted from the modern electronic lineage as "superstition" (marked "……" in the base text) and a few other lost passages were restored from the OCR and then re-read against images of the 1622 edition (one character that could not be read is shown as □). Textual notes record 40 emendations, 28 supplements and 64 variants. Images of the 1622 edition (National Diet Library copy) and, where a page is missing there, of the Naikaku Bunko copy of the same title (National Archives of Japan) were used to check the supplements and the places the electronic texts could not settle; the whole text has not been collated against images. A Japanese translation of the prefaces, juan 1 and the postscripts is included (the rest is in progress); there is no English translation yet. Classical texts are in the public domain; new material is licensed under CC BY-SA 4.0. The notes and the translation were produced with the help of an LLM and may contain errors; they are not medical advice.
